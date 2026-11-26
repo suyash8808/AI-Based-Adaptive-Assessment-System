@@ -1,0 +1,17 @@
+# Compiled binaries & object files
+irt
+irt_optimized
+cluster_sim
+*.exe
+*.out
+*.o
+
+# Generated benchmark artifacts
+benchmark_results.csv
+performance_plots.png
+
+# Editor / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
